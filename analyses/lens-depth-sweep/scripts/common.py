@@ -43,12 +43,22 @@ def load_sample(path):
 _index, _headers = None, {}
 
 
-def _get(url, start, end):
-    req = urllib.request.Request(url, headers={"Range": f"bytes={start}-{end - 1}"})
-    with urllib.request.urlopen(req) as r:
-        buf = bytearray()
-        while chunk := r.read(1 << 24):
-            buf += chunk
+def _get(url, start, end, tries=8):
+    """HTTP range read; resumes from where a dropped connection stopped, with retries."""
+    import time
+    buf, fails = bytearray(), 0
+    while len(buf) < end - start:
+        req = urllib.request.Request(url, headers={"Range": f"bytes={start + len(buf)}-{end - 1}"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                while chunk := r.read(1 << 24):
+                    buf += chunk
+        except OSError as e:
+            fails += 1
+            if fails >= tries:
+                raise
+            print(f"  retry {fails} after {type(e).__name__} at {len(buf)}/{end - start} bytes", flush=True)
+            time.sleep(min(60, 5 * fails))
     assert len(buf) == end - start, (url, start, end, len(buf))
     return bytes(buf)
 
