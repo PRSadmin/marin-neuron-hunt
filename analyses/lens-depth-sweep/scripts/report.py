@@ -22,7 +22,11 @@ ap.add_argument("--informative", type=float, default=5.0)
 a = ap.parse_args()
 os.makedirs(a.o, exist_ok=True)
 R = pd.read_parquet(a.results)
+R["excluded"] = R.excluded.astype(bool)
 K = R[~R.excluded].copy()
+for col in ("concentrated", "thin_baseline"):          # object dtype when excluded poles leave NaN
+    if col in K:
+        K[col] = K[col].astype(bool)
 
 if a.positive_control:
     out = K[["layer", "neuron", "pole", "recorded", "usable", "scored", "pct_fire", "pct_shuffled", "ex_S",
