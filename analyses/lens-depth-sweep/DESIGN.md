@@ -323,3 +323,22 @@ Saved: the sample, every pole's firing positions, per-pole scores, the bootstrap
      draw.
    - The "Known limitation, position within the document" item now applies only to position differences within a
      128-token bin.
+2. **Implementation details the plan left open (recorded after the run; none changes a rule).**
+   - **Pilot seed:** the plan gives no seed for the pilot's 8 neurons; 6362 was used.
+   - **Random draws per pole:** firings, the position-matched draw and the uniform draw each come from their own NumPy
+     stream seeded with (stage seed, layer, neuron, sign, purpose), so a pole's draws do not depend on which other
+     poles are in the run. The stage seed is 63 in stage 1, 6363 for the stability sample and 6364 in stage 2. The
+     bootstrap uses seed 63 in every stage.
+   - **Stage 2 tested layers:** layers 16–63 (48 layers). The rank correlation uses all kept poles in 16–63 and the
+     two-piece fit uses the medians at 16–63; the rise is still fitted value at 60 − fitted value at 16.
+   - **Stage 2 run one layer at a time** (`scripts/run_layers.py`): fetch, lens and score are the same scripts, run
+     layer by layer so each layer's lens file can be deleted after scoring (all of them would need about 17 GB). The
+     run was interrupted by network drops many times and resumed from the last scored layer; a layer is written only
+     once scored, so nothing was scored twice or partly.
+3. **Lens agreement below 9 of 10** (Unit and metric asks for these to be listed). They stay in the analysis.
+   - Stage 1: L24-N13203 (top 8, bottom 9).
+   - Stage 2 (22 of 3,072 neurons; the lower of top/bottom is 8 in each): L0-N10112, L10-N26540, L11-N21451,
+     L18-N22444, L19-N5936, L19-N11410, L22-N3450, L25-N22444, L27-N4032, L27-N4207, L29-N22686, L32-N4207,
+     L32-N23078, L36-N16357, L37-N24669, L41-N13428, L43-N12013, L44-N5126, L47-N5944, L49-N10750, L52-N2749,
+     L54-N5781.
+   - Stability sample and positive control: none.
