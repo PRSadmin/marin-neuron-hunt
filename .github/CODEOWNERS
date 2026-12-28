@@ -1,0 +1,5 @@
+# These parts run the experiments. A pull request that changes one of them asks the two leads for a review.
+/runner/                                   @Bash-and-tea @likelytobelaura
+/scripts/                                  @Bash-and-tea @likelytobelaura
+/schema/                                   @Bash-and-tea @likelytobelaura
+/.github/                                  @Bash-and-tea @likelytobelaura
