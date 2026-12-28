@@ -1,0 +1,71 @@
+{
+  "revision": "6402b9eb747e285b2809d0c51a1b1b8bc2da27a8",
+  "positive_ranks": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    10,
+    15,
+    16,
+    20,
+    21,
+    22,
+    26,
+    27,
+    29,
+    30
+  ],
+  "negative_counts": [
+    [
+      "Damn",
+      11
+    ],
+    [
+      "absentee",
+      3
+    ]
+  ],
+  "lens_top_two": [
+    [
+      82,
+      "s"
+    ],
+    [
+      288,
+      "es"
+    ]
+  ],
+  "documents": 136,
+  "6.320934": {
+    "positions": 285,
+    "passes": 93,
+    "below": 68,
+    "unknown": 124,
+    "matched": 217,
+    "matched_hits": 62,
+    "matched_possible": 162,
+    "control_min": 0.135658,
+    "control_max": 0.721209
+  },
+  "13.097472": {
+    "positions": 285,
+    "passes": 27,
+    "below": 258,
+    "unknown": 0,
+    "matched": 217,
+    "matched_hits": 21,
+    "matched_possible": 21,
+    "control_min": 0.03332,
+    "control_max": 0.052296
+  },
+  "zero_mean_sensitivity": {
+    "documents": 86,
+    "gap": 2.021017,
+    "fixed_control_interval": [
+      1.283349,
+      2.860331
+    ]
+  }
+}
