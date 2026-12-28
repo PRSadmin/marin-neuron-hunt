@@ -197,7 +197,6 @@ but this study does not establish a pre-registered rise with depth.
 ## Files
 
 - `DESIGN.md`: the pre-registered design and its Deviations.
-- `design.html`: a visual summary of the design.
 - `results/stage2/`: `poles.csv` (per-pole results for all 6,144 poles), `table.csv` (per layer), `verdict.json`,
   `chart.png`, `lens_match.csv`, `sample.json`.
 - `results/stage1/`: the same files for stage 1. `results/stability/` and `results/positive_control/`: per-pole
