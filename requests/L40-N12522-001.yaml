@@ -1,0 +1,56 @@
+type: contrast
+neuron: L40-N12522
+side: +
+pairs:
+- high: The painter applied two thin[[ wash]]es of blue.
+  low: The painter applied one thin[[ wash]] of blue.
+- high: After practice she always[[ wash]]es the uniforms.
+  low: After practice they always[[ wash]] the uniforms.
+- high: I heard several short[[ buzz]]es from the phone.
+  low: I heard one short[[ buzz]] from the phone.
+- high: At the gate he usually[[ buzz]]es the front desk.
+  low: At the gate I usually[[ buzz]] the front desk.
+- high: The referee recorded these coin[[ toss]]es before kickoff.
+  low: The referee recorded this coin[[ toss]] before kickoff.
+- high: Before each game she usually[[ toss]]es a coin.
+  low: Before each game we usually[[ toss]] a coin.
+- high: The trail passes two scenic[[ overlook]]s near the summit.
+  low: The trail passes one scenic[[ overlook]] near the summit.
+- high: During inspections he often[[ overlook]]s small cracks.
+  low: During inspections they often[[ overlook]] small cracks.
+- high: I heard several deep[[ sigh]]s behind me.
+  low: I heard one deep[[ sigh]] behind me.
+- high: In the final scene she always[[ sigh]]s with relief.
+  low: In the final scene I always[[ sigh]] with relief.
+- high: The dispatcher scheduled these long[[ haul]]s in April.
+  low: The dispatcher scheduled this long[[ haul]] in April.
+- high: Before dawn he often[[ haul]]s timber.
+  low: Before dawn we often[[ haul]] timber.
+- high: The update required two full[[ restart]]s overnight.
+  low: The update required one full[[ restart]] overnight.
+- high: After lunch she always[[ restart]]s the server.
+  low: After lunch they always[[ restart]] the server.
+- high: The book describes several major[[ triumph]]s in court.
+  low: The book describes one major[[ triumph]] in court.
+- high: In the last chapter he finally[[ triumph]]s over fear.
+  low: In the last chapter I finally[[ triumph]] over fear.
+- high: The trainer demonstrated these abdominal[[ crunch]]es on the mat.
+  low: The trainer demonstrated this abdominal[[ crunch]] on the mat.
+- high: During movies she often[[ crunch]]es ice.
+  low: During movies we often[[ crunch]] ice.
+- high: The hikers crossed two deep[[ drift]]s of snow.
+  low: The hikers crossed one deep[[ drift]] of snow.
+- high: After lunch he sometimes[[ drift]]s off to sleep.
+  low: After lunch they sometimes[[ drift]] off to sleep.
+- high: The nurse heard several dry[[ cough]]s from the hallway.
+  low: The nurse heard one dry[[ cough]] from the hallway.
+- high: In cold weather she often[[ cough]]s after running.
+  low: In cold weather I often[[ cough]] after running.
+- high: The farmer remembered these early[[ harvest]]s with pride.
+  low: The farmer remembered this early[[ harvest]] with pride.
+- high: Every September he personally[[ harvest]]s the grapes.
+  low: Every September we personally[[ harvest]] the grapes.
+by:
+  github: tenzu15
+  method: agent
+  model: OpenAI Codex
