@@ -98,8 +98,9 @@ The curve has four phases:
   interval lies above 1 point.
 - **Layers 48–63:** ex_S stays around 1–2.9, with a median of 1.86. The share of informative poles is 15–32%.
 
-So the positive rise between layers 16 and 60 is largely a recovery from a dip in the 20s, not a steady climb from
-early to late layers. The dip makes layer 16 a low starting point. The pre-registered onset layer (the first sampled
+Described by eye, and not part of the verdict: much of the positive rise between layers 16 and 60 looks like a
+recovery from a dip in the 20s rather than a steady climb from early to late layers, and the dip makes layer 16 a low
+starting point. No pre-registered test separates these shapes. The pre-registered onset layer (the first sampled
 layer whose interval lies above 1) is layer 1, because layers 0–15 already sit at about 1–2 points. It is not a
 useful summary of this curve.
 
@@ -128,10 +129,14 @@ Medians by band of 16 layers. The percentile columns are medians over poles of t
 (This table takes the median across the layers in each band of the per-layer medians, so it differs slightly from the
 pooled medians above.)
 
-- **Moment of firing or documents?** Excess over random neurons rises less with depth than excess over shuffled
-  positions, and the shuffled-positions percentile stays at about 50, the same as the base rate, at every depth.
-  The documents a pole fires in are not enriched for its lens tokens. Whatever depth dependence there is, it
-  appears at the moment of firing, not at the level of documents.
+- **Moment of firing or documents?** The design's warning sign for a document-level effect was excess over random
+  neurons rising with depth while excess over shuffled positions did not. That pattern is not seen. ex_R's rank
+  correlation with layer (0.040 [0.026, 0.054]) is lower than ex_S's (0.131 [0.110, 0.151]). Its rise, 0.98
+  [0.21, 2.06], has an interval that overlaps ex_S's [1.49, 2.29]; the two rises were not compared formally.
+  The shuffled-positions percentile also matches the base rate pole by pole: shuffled minus base rate has a median
+  of 0.02 points (SD 1.35, no pole beyond ±7) over the 6,132 kept poles, and a median between −0.03 and 0.09 in
+  every band of 16 layers. So the lens scores the documents a pole fires in no better than text in general. The
+  depth dependence that is seen is not explained by topic.
 - **t+0 and t+2:** the lens barely ranks the token at the firing position (t+0) or two tokens ahead (t+2) above
   chance at any depth (about 50.1–51.9). On average, the "names the token after next" pattern from PR #240 is rare
   among random neurons.
@@ -191,8 +196,9 @@ Stability check, with an independent sample of 12 neurons (seed 6363) at layers 
 
 Next-token agreement of the logit lens at strong firings is weakest in layers about 18–29, near zero there. It is
 highest in layers about 39–50 and moderate in the last layers. For random neurons, the lens is a weak predictor
-everywhere: the median excess never exceeds 3 points. A fitted lens is likely to add the most in the middle layers,
-but this study does not establish a pre-registered rise with depth.
+everywhere: the median excess never exceeds 3 points. So layers about 18–29 are where a fitted lens has the most
+room to improve on the logit lens. This study measured only the logit lens, so it does not show how much a fitted
+lens would gain there, and it does not establish the pre-registered rise with depth.
 
 ## Files
 
