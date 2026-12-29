@@ -1,0 +1,154 @@
+request: L40-N12522-001
+type: contrast
+outcome: refuted
+reason: null
+summary:
+  threshold: 6.320933818817139
+  pairs_in_predicted_direction: 0.8333333333333334
+  mean_diff: 3.0611979166666665
+  mean_diff_needed: 3.1604669094085693
+per_prompt:
+- high: The painter applied two thin[[ wash]]es of blue.
+  low: The painter applied one thin[[ wash]] of blue.
+  act_high: 10.5
+  act_low: 7.96875
+  diff: 2.53125
+- high: After practice she always[[ wash]]es the uniforms.
+  low: After practice they always[[ wash]] the uniforms.
+  act_high: 9.4375
+  act_low: 4.46875
+  diff: 4.96875
+- high: I heard several short[[ buzz]]es from the phone.
+  low: I heard one short[[ buzz]] from the phone.
+  act_high: 5.65625
+  act_low: 3.53125
+  diff: 2.125
+- high: At the gate he usually[[ buzz]]es the front desk.
+  low: At the gate I usually[[ buzz]] the front desk.
+  act_high: 8.8125
+  act_low: 5.6875
+  diff: 3.125
+- high: The referee recorded these coin[[ toss]]es before kickoff.
+  low: The referee recorded this coin[[ toss]] before kickoff.
+  act_high: 17.875
+  act_low: 12.625
+  diff: 5.25
+- high: Before each game she usually[[ toss]]es a coin.
+  low: Before each game we usually[[ toss]] a coin.
+  act_high: 16.625
+  act_low: 7.875
+  diff: 8.75
+- high: The trail passes two scenic[[ overlook]]s near the summit.
+  low: The trail passes one scenic[[ overlook]] near the summit.
+  act_high: 12.375
+  act_low: 7.53125
+  diff: 4.84375
+- high: During inspections he often[[ overlook]]s small cracks.
+  low: During inspections they often[[ overlook]] small cracks.
+  act_high: 14.0625
+  act_low: 5.21875
+  diff: 8.84375
+- high: I heard several deep[[ sigh]]s behind me.
+  low: I heard one deep[[ sigh]] behind me.
+  act_high: 14.125
+  act_low: 7.96875
+  diff: 6.15625
+- high: In the final scene she always[[ sigh]]s with relief.
+  low: In the final scene I always[[ sigh]] with relief.
+  act_high: 2.78125
+  act_low: 11.3125
+  diff: -8.53125
+- high: The dispatcher scheduled these long[[ haul]]s in April.
+  low: The dispatcher scheduled this long[[ haul]] in April.
+  act_high: 17.375
+  act_low: 11.125
+  diff: 6.25
+- high: Before dawn he often[[ haul]]s timber.
+  low: Before dawn we often[[ haul]] timber.
+  act_high: 9.3125
+  act_low: 6.28125
+  diff: 3.03125
+- high: The update required two full[[ restart]]s overnight.
+  low: The update required one full[[ restart]] overnight.
+  act_high: 14.75
+  act_low: 8.6875
+  diff: 6.0625
+- high: After lunch she always[[ restart]]s the server.
+  low: After lunch they always[[ restart]] the server.
+  act_high: 17.375
+  act_low: 14.8125
+  diff: 2.5625
+- high: The book describes several major[[ triumph]]s in court.
+  low: The book describes one major[[ triumph]] in court.
+  act_high: 14.875
+  act_low: 15.6875
+  diff: -0.8125
+- high: In the last chapter he finally[[ triumph]]s over fear.
+  low: In the last chapter I finally[[ triumph]] over fear.
+  act_high: 14.25
+  act_low: 12.4375
+  diff: 1.8125
+- high: The trainer demonstrated these abdominal[[ crunch]]es on the mat.
+  low: The trainer demonstrated this abdominal[[ crunch]] on the mat.
+  act_high: 12.1875
+  act_low: 13.5625
+  diff: -1.375
+- high: During movies she often[[ crunch]]es ice.
+  low: During movies we often[[ crunch]] ice.
+  act_high: 12.5625
+  act_low: 10.6875
+  diff: 1.875
+- high: The hikers crossed two deep[[ drift]]s of snow.
+  low: The hikers crossed one deep[[ drift]] of snow.
+  act_high: 9.5625
+  act_low: 10.875
+  diff: -1.3125
+- high: After lunch he sometimes[[ drift]]s off to sleep.
+  low: After lunch they sometimes[[ drift]] off to sleep.
+  act_high: 11.625
+  act_low: 10.125
+  diff: 1.5
+- high: The nurse heard several dry[[ cough]]s from the hallway.
+  low: The nurse heard one dry[[ cough]] from the hallway.
+  act_high: 14.5625
+  act_low: 8.875
+  diff: 5.6875
+- high: In cold weather she often[[ cough]]s after running.
+  low: In cold weather I often[[ cough]] after running.
+  act_high: 11.6875
+  act_low: 9.125
+  diff: 2.5625
+- high: The farmer remembered these early[[ harvest]]s with pride.
+  low: The farmer remembered this early[[ harvest]] with pride.
+  act_high: 16.625
+  act_low: 13.5625
+  diff: 3.0625
+- high: Every September he personally[[ harvest]]s the grapes.
+  low: Every September we personally[[ harvest]] the grapes.
+  act_high: 13.75
+  act_low: 9.25
+  diff: 4.5
+model: marin-community/marin-32b-base@f19b346615212ff9a6d92c10861a9cdb100cbf97
+runner_commit: a18ee4bf2d0a2cb99e31f0590db5438b1ec46eae
+request_commit: 3b6e58aa9523e8390d6ac9d128fd56cdd2d1b312
+gpu: NVIDIA H200
+date: '2026-12-29'
+seconds: 0.8
+atlas_stats:
+  n: 9995501.0
+  mean: 0.06094852462410927
+  std: 1.1017184257507324
+  frac_pos: 0.5112169981002808
+  max: 27.0
+  min: -22.25
+  scale_abs_p999: 11.139739036560059
+  pos_q5: 0.14074645936489105
+  pos_q9: 1.2521497011184692
+  pos_q99: 6.320933818817139
+  pos_q999: 13.097472190856934
+  pos_q9999: 18.10558319091797
+  neg_q5: 0.12980195879936218
+  neg_q9: 1.2521497011184692
+  neg_q99: 3.5866377353668213
+  neg_q999: 6.853895664215088
+  neg_q9999: 10.273508071899414
