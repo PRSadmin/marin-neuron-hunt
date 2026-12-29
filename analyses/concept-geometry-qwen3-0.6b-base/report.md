@@ -12,6 +12,10 @@ Layer **14** of 28 (fixed by --layer). Directions are fit on one half of the doc
 | Map: match with R1 [95% CI] | 0.463 [0.42, 0.52] | 0.387 | 0.057 |
 | Map: match with R2 [95% CI] | 0.672 [0.63, 0.69] | 0.535 | 0.389 |
 
+**R2 independence limitation:** Its 8,817 multi-label reference comments do not overlap the analysis comments, but 484 Reddit threads appear in both sets. R2 is therefore not fully thread-independent.
+
+The map RSA and its bootstrap use all family-member documents; the shared-axis AUROC uses a held-out document half, and map split-half agreement compares the two halves. See [README.md](README.md) for per-member AUROC and post-hoc sensitivity checks.
+
 Map communities at layer 14: {affection, awe, joy, pride}; {amusement, surprise}; {anger, anxiety, disgust, fear, sadness, shame}; {gratitude}
 
 Edges whose 95% interval is above 0 (strongest first): anxiety–fear 0.63, disgust–fear 0.52, affection–joy 0.46, fear–sadness 0.45, anger–disgust 0.43, anxiety–sadness 0.43, disgust–shame 0.41, anxiety–shame 0.41, fear–shame 0.41, sadness–shame 0.39, affection–pride 0.34, joy–pride 0.31
