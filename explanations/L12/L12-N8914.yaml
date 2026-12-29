@@ -1,0 +1,46 @@
+neuron: L12-N8914
+data: pilot/fineweb-10m-sparse
+label: "period in abbreviations and initialisms"
+positive:
+  status: explained
+  confidence: high
+  cue_type: mixed
+  explanation: >-
+    Fires on the period in dotted initialisms and abbreviations: tokenizer pieces like ".T", ".E", ".S"
+    in "V.A.T.", "C.O.R.E." and "K.I.S.S.", abbreviation words immediately before their period
+    ("Inc.", "Co.", "Jr.", "No.", "St."), and single-letter initials ("J. W.", "D. B."). The dot is what
+    matters: ordinary sentence-ending periods, decimal dots and URL dots stay below threshold in the
+    dense check, and the logit lens pushes dot-prefixed tokens (".,", ".;", ".:"). Strongest +8.56;
+    13,828 stored positive firings vs 462 negative.
+  fires_on: >-
+    the period in dotted initialisms/acronyms ('U.S.', 'V.A.T.', 'L.I.G.H.T.'), abbreviation words right
+    before their period ('Inc.', 'Co.', 'Jr.', 'No.', 'St.', 'etc.'), and single-letter initials
+    ('J. W.')
+  not_on: >-
+    ordinary sentence-ending periods (deep tier pilot/fineweb-1m, 3 docs: 290 tokens, max +0.135, below
+    the 99th-percentile threshold 0.179), decimal dots (6 tokens, max +0.135) and domain/URL dots such
+    as '.com', '.org', '.html' (7 tokens, max +0.05); other non-abbreviation dot contexts untested.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+negative:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    Much weaker than the positive side (peak -2.48 vs +8.56; 462 stored negative firings vs 13,828
+    positive): its strongest dot-letter firings are periods in non-initialism contexts such as emails
+    ("alex.jankovic"), file names/versions ("gpedit.msc", "2.four%") and URLs, plus scattered weak
+    firings on discourse connectives ("However", "so", "Therefore"), abbreviation/title words ("etc",
+    "et al.", "Dr", "Mr") and standalone periods after dates/abbreviations. No single coherent cue
+    explains the side.
+  fires_on: >-
+    weakly on dots in emails, file names, versions and decimal-like strings, and on scattered
+    discourse/abbreviation words ('However', 'etc', 'Dr', 'Mr')
+  not_on: "untested; no clean absence condition identified"
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  verification: untested
+relation: unrelated
+relation_note: >-
+  The positive side is a strong abbreviation/initialism-period detector; the negative side is weak and
+  mixed, so no shared job is claimed.
+by:
+  - {github: kaichueno, method: agent, model: deepseek-v4.1-flash}
