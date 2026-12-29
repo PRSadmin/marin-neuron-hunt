@@ -12,10 +12,21 @@ most needed for.
 
 ## Result
 
-**Inconclusive. The investigation is complete.** Over all kept poles the rise clears the bar: 1.85 percentile points
-[1.49, 2.29] between layers 16 and 60, with a rank correlation of 0.131 [0.110, 0.151]. One of the two
-pre-registered sensitivity checks disagrees, though. The design makes any disagreement inconclusive. Stage 2 is the
-final stage, so this verdict is final.
+**A positive association with depth is found in every analysis. Whether it amounts to at least 1 percentile point,
+our pre-registered minimum, is unresolved, because the high-recovery check has too few deep-layer poles.** By the
+design's rule, the verdict is therefore inconclusive. Stage 2 is the final stage, so the investigation is complete.
+
+Task #63 is open-ended (it asks contributors to pick a lens and a question). The question, the 1-point minimum and
+the verdict rule are ours, fixed in DESIGN.md before any data was read. "Inconclusive" refers to that pre-registered
+claim: for random neurons, excess over shuffled positions is positively rank-correlated with layer across layers
+16–63, **and** its fitted median rises by at least 1 point from layer 16 to layer 60, on all kept poles and on both
+sensitivity subsets.
+
+- **Established:** the positive rank correlation, in all three analyses (table below), and, on all kept poles, a
+  rise of 1.85 points [1.49, 2.29].
+- **Unresolved:** only the size condition, and only on the high-recovery subset. The check exists because the sparse
+  tier loses more firings in the deepest layers. In layers 60–63 the subset keeps 5–20 poles per layer, too few to
+  settle whether the ≥ 1-point rise survives (−4.77 [−6.86, 3.27]).
 
 | Stage 2, excess over shuffled positions | Rise, layer 60 − 16 (pp) [95% CI] | Rank correlation [95% CI] | Verdict |
 |---|---|---|---|
@@ -23,10 +34,8 @@ final stage, so this verdict is final.
 | High recovery only (recovery ≥ 0.617) | −4.77 [−6.86, 3.27] | 0.107 [0.073, 0.137] | inconclusive |
 | Document-concentrated poles left out | 1.85 [1.49, 2.28] | 0.131 [0.110, 0.151] | holds |
 
-The rise is positive, but the curve is not a steady climb. It dips in the 20s and recovers after about layer 38 (see
-Shape). The high-recovery check fails because the last layers keep only a handful of poles in it, not because its
-poles show no ordering with depth: its rank correlation is clearly above 0. Before the run, there was no rule for
-a subset that small (see Limitations).
+The curve is not a steady climb: it dips in the 20s and recovers after about layer 38 (see Shape). Before the run,
+there was no rule for a sensitivity subset this small (see Limitations).
 
 ![Stage 2 chart](results/stage2/chart.png)
 
