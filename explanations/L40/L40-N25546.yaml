@@ -6,11 +6,12 @@ positive:
   confidence: weak
   cue_type: next-token
   explanation: >-
-    Fires where the text is about to state the converse of what it just said, and pushes that vocabulary into the
-    next-token distribution. Six of its ten strongest firings are the "vice" of "vice versa"; the rest are
+    Fires where the text is about to state the converse of what it just said, and its output favours that
+    vocabulary. Six of its ten strongest firings are the "vice" of "vice versa"; the rest are
     "and"/"or"/"," introducing a balancing or consequential clause ("and hence", "and a wider insurer network",
-    "and that's okay"). The logit lens agrees and is the strongest evidence: this side promotes "convers-" (+14.0),
-    " vice" (+10.9), "Conversely" (+10.8), "converse" (+9.0), "vice" (+8.7), "versa" (+6.3), "likewise" (+6.0).
+    "and that's okay"). The logit lens agrees, though it reads what the neuron outputs rather than showing what
+    it causes: the favoured tokens are "convers-" (+14.0), " vice" (+10.9), "Conversely" (+10.8), "converse"
+    (+9.0), "vice" (+8.7), "versa" (+6.3), "likewise" (+6.0).
     The label is the next-token preference, not a condition on firing: a third of the strong firings are ordinary
     conjunctions, so the reversal reading is a tendency rather than a rule.
   fires_on: "'vice' in 'vice versa' (6 of the 10 strongest firings); 'and'/'or'/',' where the next clause gives the converse or a balancing consequence"
