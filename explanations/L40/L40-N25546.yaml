@@ -38,4 +38,4 @@ relation_note: >-
   other hand"). The positive side is an order of magnitude stronger, so if only one side has a job it is the
   positive one.
 by:
-  - {github: pabloruizsanchezadmin-sys, method: agent, model: instinct-agent}
+  - {github: PRSadmin, method: agent, model: instinct-agent}
