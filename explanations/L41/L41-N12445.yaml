@@ -15,7 +15,7 @@ positive:
     "make sure they are on the release form" (43.5 and 40.3, its two strongest). The label is a preference over
     the next token, not a condition on firing: several strong firings are on ordinary function words ("yet",
     "now", "off") with no list nearby, so this side is explained only at weak confidence.
-  fires_on: "points where an item is about to be named in a list or a record (a form, a list of foods, a name on a legal act); the next-token distribution is dominated by 'listed', 'entries', 'entry', 'listing'"
+  fires_on: "points where an item is about to be named in a list or a record (a form, a list of foods, a name on a legal act); the next-token distribution favours 'listed', 'entries', 'entry' and 'listing' at the top"
   not_on: "not only list contexts: strong firings also occur on 'yet', 'now' and 'off' with no enumeration nearby, so the firing set is broader than the next-token preference"
   evidence: [0, 1, 3, 4, 6, 7, 8, 9]
   verification: untested
